@@ -166,7 +166,7 @@ TeleopTwistJoy::TeleopTwistJoy(const rclcpp::NodeOptions & options)
     "Teleop enable button %" PRId64 ".", pimpl_->enable_button);
   ROS_INFO_COND_NAMED(pimpl_->z_control_button >= 0,
                       "TeleopTwistJoy",
-                      "Turbo on button %" PRId64 ".",
+                      "Z control button %" PRId64 ".",
                       pimpl_->z_control_button);
   ROS_INFO_COND_NAMED(
     pimpl_->enable_turbo_button >= 0, "TeleopTwistJoy",
